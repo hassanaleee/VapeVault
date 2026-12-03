@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+
+# Packaging & installer outputs
+build/
+dist/
+installer/Output/
+release/*.exe
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local databases, backups, logs & exports
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.sqlite
+*.sqlite3
+*.bak
+logs/
+backups/
+receipts/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Test / coverage
+.pytest_cache/
+.coverage
+htmlcov/

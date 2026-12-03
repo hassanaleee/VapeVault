@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <!-- Restrained flat Dark Forest background tile -->
+  <rect x="24" y="24" width="464" height="464" rx="96" fill="#17231D" stroke="#32473D" stroke-width="14"/>
+  <!-- Subtle inner vault housing -->
+  <rect x="88" y="88" width="336" height="336" rx="52" fill="#254C40" stroke="#65B891" stroke-width="14"/>
+  <!-- Outer geometric vault ring -->
+  <circle cx="256" cy="256" r="88" stroke="#F1F5F2" stroke-width="20"/>
+  <!-- Inner sage core -->
+  <circle cx="256" cy="256" r="30" fill="#65B891"/>
+  <!-- Cardinal vault spokes -->
+  <line x1="256" y1="128" x2="256" y2="168" stroke="#65B891" stroke-width="20" stroke-linecap="round"/>
+  <line x1="256" y1="344" x2="256" y2="384" stroke="#65B891" stroke-width="20" stroke-linecap="round"/>
+  <line x1="128" y1="256" x2="168" y2="256" stroke="#65B891" stroke-width="20" stroke-linecap="round"/>
+  <line x1="344" y1="256" x2="384" y2="256" stroke="#65B891" stroke-width="20" stroke-linecap="round"/>
+</svg>
